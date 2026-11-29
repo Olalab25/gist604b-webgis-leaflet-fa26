@@ -1,4 +1,4 @@
-# Tempe, Arizona Interactive Web GIS Application
+# WebGIS and Full Stack Orchestration
 
 **Student:** Ibrahim Oladeni
 
@@ -132,7 +132,3 @@ gist604b-webgis-leaflet-fa26/
 ## Data Attribution
 
 OpenStreetMap data is provided by OpenStreetMap contributors under the Open Database License (ODbL).
-
-## Acknowledgments
-
-This project was developed as part of the GIST 604B – Open Source GIS course at the University of Arizona to demonstrate the integration of open-source geospatial technologies into an interactive web mapping application.
